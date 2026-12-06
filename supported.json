@@ -49,6 +49,13 @@
       "patches": "cl-2026-10-18",
       "patch": "3.4.5+cl-2026-10-18",
       "status": "supported"
+    },
+    {
+      "version": "3.4.6",
+      "commit": "fe2010cc7c76bad6fcaab035b37355da989f7553",
+      "patches": "cl-2026-10-18",
+      "patch": "3.4.6+cl-2026-10-18",
+      "status": "supported"
     }
   ]
 }
